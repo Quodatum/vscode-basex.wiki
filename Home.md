@@ -2,5 +2,5 @@
 
 * [Install](Installation)
 ## XQuery features
-* [Completion]([xquerycompletion)
+* [Code completion]([xquery-code-completion)
 
