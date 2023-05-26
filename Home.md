@@ -1,6 +1,6 @@
 
 
-* [Install](Installation)
+* [Install](installation.md)
 ## XQuery features
-* [Code completion](xquery-code-completion)
+* [Code completion](xquery-code-completion.md)
 
